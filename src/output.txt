@@ -1,0 +1,154 @@
+    Task 1: Haberman's Survival Data Set
+
+    p:1.0 k:1
+    empirical error: 0.010327
+    true error     : 0.337255
+    difference     : 0.326928
+
+    p:1.0 k:3
+    empirical error: 0.164902
+    true error     : 0.296013
+    difference     : 0.131111
+
+    p:1.0 k:5
+    empirical error: 0.199346
+    true error     : 0.277582
+    difference     : 0.078235
+
+    p:1.0 k:7
+    empirical error: 0.212222
+    true error     : 0.266601
+    difference     : 0.054379
+
+    p:1.0 k:9
+    empirical error: 0.217712
+    true error     : 0.261242
+    difference     : 0.043529
+
+    p:2.0 k:1
+    empirical error: 0.010327
+    true error     : 0.326209
+    difference     : 0.315882
+
+    p:2.0 k:3
+    empirical error: 0.160261
+    true error     : 0.299804
+    difference     : 0.139542
+
+    p:2.0 k:5
+    empirical error: 0.201373
+    true error     : 0.282157
+    difference     : 0.080784
+
+    p:2.0 k:7
+    empirical error: 0.212876
+    true error     : 0.268758
+    difference     : 0.055882
+
+    p:2.0 k:9
+    empirical error: 0.219281
+    true error     : 0.260719
+    difference     : 0.041438
+
+    p:inf k:1
+    empirical error: 0.010327
+    true error     : 0.335686
+    difference     : 0.325359
+
+    p:inf k:3
+    empirical error: 0.162288
+    true error     : 0.296667
+    difference     : 0.134379
+
+    p:inf k:5
+    empirical error: 0.195425
+    true error     : 0.275098
+    difference     : 0.079673
+
+    p:inf k:7
+    empirical error: 0.210588
+    true error     : 0.265556
+    difference     : 0.054967
+
+    p:inf k:9
+    empirical error: 0.217255
+    true error     : 0.259739
+    difference     : 0.042484
+
+    Task 2: Circle Separator Data Set
+
+    p:1.0 k:1
+    empirical error: 0.000000
+    true error     : 0.069467
+    difference     : 0.069467
+
+    p:1.0 k:3
+    empirical error: 0.029867
+    true error     : 0.090000
+    difference     : 0.060133
+
+    p:1.0 k:5
+    empirical error: 0.050800
+    true error     : 0.106933
+    difference     : 0.056133
+
+    p:1.0 k:7
+    empirical error: 0.068000
+    true error     : 0.120667
+    difference     : 0.052667
+
+    p:1.0 k:9
+    empirical error: 0.082667
+    true error     : 0.138000
+    difference     : 0.055333
+
+    p:2.0 k:1
+    empirical error: 0.000000
+    true error     : 0.066000
+    difference     : 0.066000
+
+    p:2.0 k:3
+    empirical error: 0.027733
+    true error     : 0.086267
+    difference     : 0.058533
+
+    p:2.0 k:5
+    empirical error: 0.046533
+    true error     : 0.100267
+    difference     : 0.053733
+
+    p:2.0 k:7
+    empirical error: 0.065867
+    true error     : 0.117733
+    difference     : 0.051867
+
+    p:2.0 k:9
+    empirical error: 0.083467
+    true error     : 0.140133
+    difference     : 0.056667
+
+    p:inf k:1
+    empirical error: 0.000000
+    true error     : 0.074933
+    difference     : 0.074933
+
+    p:inf k:3
+    empirical error: 0.029467
+    true error     : 0.088267
+    difference     : 0.058800
+
+    p:inf k:5
+    empirical error: 0.045867
+    true error     : 0.102000
+    difference     : 0.056133
+
+    p:inf k:7
+    empirical error: 0.066400
+    true error     : 0.121067
+    difference     : 0.054667
+
+    p:inf k:9
+    empirical error: 0.086933
+    true error     : 0.149067
+    difference     : 0.062133
+
